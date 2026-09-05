@@ -1,10 +1,10 @@
 # Olá! Me chamo Joshua é um Prazer! 👋
  
-Desenvolvedor back-end em formação. Trabalho com C# (.NET), Node.js e bancos relacionais. Meus projetos aqui incluem microsserviços com Entity Framework Core, tratamento global de erros e controle de concorrência — e um app Flutter com SQLite. Estudando testes automatizados e estruturas de dados.
+Desenvolvedor back-end. Trabalho com C# (.NET), Node.js e bancos relacionais. Meus projetos aqui incluem microsserviços com Entity Framework Core, tratamento global de erros e controle de concorrência — e um app Flutter com SQLite. Estudando testes automatizados e estruturas de dados.
  
 ## 🚀 Sobre mim
  
-- 💻 Desenvolvedor em formação com experiência em **JavaScript - Node.js**, **C#** e **SQL - MySql, Postgresql e Sqlite**
+- 💻 Desenvolvedor em formação com experiência em **JavaScript - Node.js**, **C#** e **SQL - MySQL, PostgreSQL e SQLite**
 - 📱 Trabalhando com **Flutter** e **SQLite** para desenvolvimento mobile
 - 🌍 Localizado em Passo de Torres, Santa Catarina
 - 📚 Sempre aprendendo e crescendo como desenvolvedor
