@@ -1,6 +1,6 @@
 # Olá! Me chamo Joshua é um Prazer! 👋
  
-Sou um desenvolvedor em formação apaixonado por programação e sempre em busca de novos desafios. Adoro aprender novas tecnologias e compartilhar conhecimento com a comunidade.
+Desenvolvedor back-end em formação. Trabalho com C# (.NET), Node.js e bancos relacionais. Meus projetos aqui incluem microsserviços com Entity Framework Core, tratamento global de erros e controle de concorrência — e um app Flutter com SQLite. Estudando testes automatizados e estruturas de dados.
  
 ## 🚀 Sobre mim
  
